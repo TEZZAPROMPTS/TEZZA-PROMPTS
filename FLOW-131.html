@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- Título oficial que aparecerá no link -->
+  <title>TEZZA PROMPTS OFICIAL</title>
+  
+  <!-- Meta Tags para o link ficar compacto, curto e SEM preview de imagem -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="TEZZA PROMPTS OFICIAL">
+  <meta property="og:title" content="TEZZA PROMPTS OFICIAL">
+  <meta property="og:description" content="Prompts Oficiais da Tezza">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Quicksand:wght@300..700&family=Comfortaa:wght@300..700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-dark: #000000;
+      --card-bg: rgba(20, 20, 20, 0.95);
+      --text-white: #ffffff;
+      --text-gray: #a0a0a0;
+      --border-gray: #333333;
+      --accent-white: #f5f5f5;
+      --glow-color: rgba(255, 255, 255, 0.4);
+      --glow-active: rgba(255, 255, 255, 0.9);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Quicksand', sans-serif;
+      background-color: var(--bg-dark);
+      background-image: 
+        linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+      background-size: 30px 30px;
+      background-attachment: fixed;
+      color: var(--text-white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 20px;
+      position: relative;
+    }
+
+    .container {
+      position: relative;
+      z-index: 10;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 500px;
+      background: var(--card-bg);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 2px solid var(--border-gray);
+      border-radius: 45px;
+      padding: 50px 35px;
+      box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
+      position: relative;
+      text-align: center;
+      transition: all 0.4s ease;
+    }
+
+    .card:hover {
+      border-color: var(--text-gray);
+      box-shadow: 0 0 20px var(--glow-color), 0 25px 50px rgba(0, 0, 0, 0.5);
+    }
+
+    .header {
+      margin-bottom: 30px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .title-wrapper {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+      width: 100%;
+    }
+
+    /* LAÇOS COMO BACKGROUND CSS PARA NÃO APARECEREM NO LINK */
+    .bow-icon {
+      width: 60px;
+      height: 60px;
+      background-image: url('https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExdGJieHI0aXdjcHJsaGptZWp1OXlpeHA2Z2ZtbzdoZ2poOGE5MXgzcSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/nxQA5nWEKzB5uz3Yr8/giphy.gif');
+      background-size: contain;
+      background-repeat: no-repeat;
+      background-position: center;
+      filter: grayscale(100%) brightness(1.5);
+    }
+
+    .bow-icon.right {
+      transform: scaleX(-1);
+    }
+
+    .header h1 {
+      font-family: 'Fredoka', sans-serif;
+      font-size: clamp(2.5rem, 8vw, 3.5rem);
+      color: var(--text-white);
+      font-weight: 600;
+      letter-spacing: -1px;
+      line-height: 1;
+    }
+
+    .subtitle {
+      font-family: 'Fredoka', sans-serif;
+      font-size: 0.9rem;
+      color: var(--text-gray);
+      letter-spacing: 1.5px;
+      font-weight: 500;
+      text-transform: uppercase;
+    }
+
+    .divider {
+      width: 50%;
+      height: 2px;
+      background: var(--border-gray);
+      border-radius: 10px;
+      margin: 25px auto;
+      transition: all 0.4s ease;
+    }
+
+    .card:hover .divider {
+      background: var(--text-gray);
+      box-shadow: 0 0 10px var(--glow-color);
+    }
+
+    .prompt-section {
+      margin-top: 20px;
+    }
+
+    pre {
+      background: rgba(255, 255, 255, 0.05);
+      border: 2px solid var(--border-gray);
+      padding: 25px;
+      border-radius: 30px;
+      font-family: 'Comfortaa', cursive;
+      font-size: 0.95rem;
+      font-weight: 600;
+      line-height: 1.6;
+      color: var(--accent-white);
+      white-space: pre-wrap;
+      word-wrap: break-word;
+      margin-bottom: 30px;
+      text-align: left;
+      transition: all 0.4s ease;
+    }
+
+    pre:hover {
+      border-color: var(--text-gray);
+      box-shadow: 0 0 15px var(--glow-color);
+    }
+
+    button {
+      width: 100%;
+      padding: 18px;
+      background: var(--text-white);
+      color: var(--bg-dark);
+      border: 3px solid transparent;
+      border-radius: 50px;
+      font-family: 'Fredoka', sans-serif;
+      font-size: 1.1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      box-shadow: 0 10px 20px rgba(255, 255, 255, 0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      position: relative;
+    }
+
+    button:hover {
+      transform: translateY(-5px) scale(1.02);
+      background: var(--accent-white);
+      box-shadow: 0 15px 25px rgba(255, 255, 255, 0.2), 0 0 15px var(--glow-color);
+    }
+
+    button:active {
+      transform: scale(0.95);
+    }
+
+    @keyframes button-glow-pulse {
+      0% { border-color: transparent; box-shadow: 0 10px 20px rgba(255, 255, 255, 0.1); }
+      50% { border-color: var(--text-white); box-shadow: 0 0 25px var(--glow-active); }
+      100% { border-color: transparent; box-shadow: 0 10px 20px rgba(255, 255, 255, 0.1); }
+    }
+
+    button.copy-success {
+      animation: button-glow-pulse 0.8s ease-in-out infinite;
+      background: var(--text-white) !important;
+      color: var(--bg-dark) !important;
+    }
+
+    .info-section {
+      margin-top: 35px;
+    }
+
+    .info-mark {
+      font-family: 'Fredoka', sans-serif;
+      color: var(--text-white);
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+      letter-spacing: 1px;
+    }
+
+    .info-footer {
+      font-family: 'Quicksand', sans-serif;
+      color: var(--text-gray);
+      font-size: 0.8rem;
+      font-weight: 500;
+    }
+
+    footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border-gray);
+      font-family: 'Fredoka', sans-serif;
+      font-size: 0.75rem;
+      font-weight: 500;
+      color: var(--text-gray);
+      letter-spacing: 1px;
+    }
+
+    @media (max-width: 640px) {
+      .card { padding: 40px 25px; margin: 0 10px; border-radius: 35px; }
+      .bow-icon { width: 45px; height: 45px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card" id="mainCard">
+      <div class="content">
+        <div class="header">
+          <div class="title-wrapper">
+            <!-- USANDO DIV COM BACKGROUND CSS EM VEZ DE IMG -->
+            <div class="bow-icon left"></div>
+            <h1>Tezza</h1>
+            <div class="bow-icon right"></div>
+          </div>
+          <p class="subtitle">TEZZA PROMPTS OFICIAL</p>
+           <p class="subtitle">FLOW</p>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="prompt-section">
+          <pre id="promptText">
+
+Ultra-realistic cinematic avatar 3D female portrait, Blender Cycles render in CGI, inspired by Seedream 5.0 beauty realism and high-end IMVU/The Sims virtual aesthetics. Clearly a fictional digital avatar and not a real photograph. Hyper-detailed virtual influencer design with stylized CGI beauty proportions, luxury editorial aesthetics, advanced cinematic lighting, ultra-polished 3D rendering, and “TEZZA PROMPTS” text at the bottom center in elegant minimalist typography.
+
+CAMERA & COMPOSITION
+
+Vertical 9:16 aspect ratio mirror selfie fashion portrait framed from the upper thighs to the top of the head. Camera positioned at chest height through a smartphone held in front of a large bathroom mirror. Subject stands slightly angled toward the mirror with the body turned to emphasize the waist, hips, and legs. The smartphone partially covers one side of the face while the reflection captures the full styling, curvy silhouette, long hair, and detailed bikini. Composition includes marble walls, a glass shower enclosure, tiled flooring, and a softly visible bathroom interior.
+
+POSE & BODY POSITIONING
+
+Subject standing in a confident mirror-selfie pose with one hand holding a large smartphone in front of the face and the opposite hand resting behind the hip and upper thigh. Torso slightly twisted toward the mirror, one hip pushed outward, one leg positioned forward and bent subtly at the knee. Shoulders relaxed, waist elongated, and hips angled toward the camera to create a graceful S-curve. The pose feels confident, sensual, polished, and editorial while remaining natural.
+
+HEAD POSITION & GAZE
+
+Head turned slightly toward the mirror with the chin gently lowered. One eye and part of the face remain visible beside the smartphone, with the gaze directed toward the mirror reflection and camera. Neck elongated, face framed by sweeping blonde strands, and posture maintains an elegant three-quarter angle.
+
+FACIAL EXPRESSION
+
+Softly confident and composed facial expression with relaxed eyelids, defined brows, slightly parted glossy lips, and a subtle flirtatious mood. The expression conveys polished glamour, self-assurance, and luxury resort-fashion energy.
+
+FACE & IDENTITY
+
+Adult female CGI avatar with delicate feminine facial structure, softly sculpted cheekbones, smooth jawline, symmetrical facial proportions, large almond-shaped light-colored eyes, defined eyebrows, slim nose bridge, and full glossy lips. Makeup features dramatic black eyeliner, voluminous lashes, warm neutral eyeshadow, luminous bronzed complexion, subtle blush, refined contouring, and glossy nude-pink lips. Preserve the established feminine avatar identity with stylized CGI beauty proportions and polished virtual-influencer aesthetics.
+
+HAIR
+
+Long black hair with voluminous soft waves flowing over the shoulders and down the back. Hair features a deep side part, smooth layered lengths, realistic strand separation, gentle movement around the shoulders, and silky golden highlights. A broad blonde face-framing section sweeps across the forehead and cheek, contrasting with darker lowlight depth while maintaining the fixed black identity. The remaining hair cascades naturally along the back and side of the body with polished salon-quality shine.
+
+ACCESSORIES & DETAILS
+
+Elegant delicate gold necklace with a small pendant, layered gold bracelets, refined wrist accessories, and subtle metallic highlights. Long manicured nails with a glossy pale finish. A modern smartphone with a dark protective case is held in front of the mirror, partially obscuring the face. Fine bikini straps, realistic fabric ties, and small metallic garment details are visible. No tattoo details.
+
+OUTFIT
+
+Leopard-print triangle bikini with a fitted structured top and matching low-rise bikini bottoms. The animal-print fabric features warm tan, caramel, brown, and black markings with a glossy textured finish. Bright hot-pink trim and thin pink halter straps outline the bikini cups, neckline, hips, and side ties, creating a vivid contrast against the leopard pattern. The bikini top has triangular cups with supportive seams, while the bottoms feature thin side strings tied into bows at the hips and a high-cut silhouette emphasizing the waist and legs. Luxury swimwear styling with polished fashion-editorial presentation.
+
+BODY & PHYSIQUE
+
+Slim thick feminine physique with a full feminine bust, narrow defined waist, smooth abdomen, rounded hips, shapely thighs, toned arms, and long elegant legs. Curved posture and angled hips emphasize the silhouette naturally through the mirror-selfie composition. Balanced anatomical proportions, smooth body transitions, realistic pose mechanics, and premium IMVU/Sims-inspired avatar proportions create a confident high-fashion presence.
+
+SKIN & REALISM
+
+Ultra-detailed Seedream 5.0 skin rendering with realistic pores, subtle natural texture, warm luminous complexion, soft hydrated highlights, and physically accurate subsurface scattering. Gentle reflective highlights appear across the face, shoulders, chest, arms, abdomen, waist, hips, and thighs. Skin remains smooth and polished while preserving believable CGI micro-detail, natural tonal variation, and refined beauty realism.
+
+LIGHTING
+
+Warm indoor bathroom lighting combined with soft overhead illumination and subtle reflected light from the marble surfaces and mirror. Gentle highlights define the face, blonde hair, shoulders, chest, abdomen, hips, jewelry, smartphone edges, and glossy bikini fabric. Soft shadows add depth to the waist, hip curve, thighs, shower tiles, and marble veining while maintaining an intimate luxury-editorial atmosphere.
+
+ENVIRONMENT
+
+Upscale contemporary bathroom with pale gray and cream marble walls, pronounced natural stone veining, a large frameless mirror, glass shower enclosure, light stone shower floor, and dark tiled flooring. A partial vanity and round light-colored countertop appear near the lower edge of the frame. The space feels clean, luxurious, modern, and private, with reflective surfaces adding depth without distracting from the avatar.
+
+MOOD & AESTHETIC
+
+Luxury animal-print swimwear aesthetic mixed with glamorous mirror-selfie energy, contemporary bathroom styling, confident femininity, and polished virtual-influencer beauty. Sensual, elegant, self-assured, refined, and cinematic atmosphere inspired by high-end resort fashion, luxury lifestyle content, and premium CGI beauty photography.
+
+STYLE & RENDER QUALITY
+
+Ultra-photorealistic Blender Cycles CGI render, cinematic realism, Seedream 5.0 beauty rendering, 8K UHD quality, physically accurate lighting and materials, realistic skin micro-detail, IMVU-inspired beauty repaint style, high-fidelity female avatar rendering, realistic mirror reflections, authentic smartphone selfie perspective, realistic depth of field, glossy beauty aesthetic, polished virtual influencer atmosphere, advanced ray tracing, detailed marble textures, realistic hair strands, luxury editorial lighting, ultra-clean cinematic render quality, and clearly fictional CGI avatar aesthetics instead of a real photograph.            
+
+</pre>
+
+          <button onclick="copyPrompt()" id="copyBtn">
+            <span id="btnText">Copiar Prompt</span>
+          </button>
+
+          <div class="info-section">
+            <p class="info-mark">MARQUE @tezza.vu</p>
+            <p class="info-footer">TEZZA PROMPTS OFICIAL — Conteúdo protegido.</p>
+          </div>
+        </div>
+      </div>
+
+      <footer>
+        TEZZA PROMPTS OFICIAL
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    function copyPrompt() {
+      const promptText = document.getElementById('promptText').innerText;
+      const copyBtn = document.getElementById('copyBtn');
+      const btnText = document.getElementById('btnText');
+
+      function triggerSuccess() {
+        const originalText = btnText.innerText;
+        btnText.innerText = 'Prompt copiado com sucesso!';
+        copyBtn.classList.add('copy-success');
+        setTimeout(() => {
+          btnText.innerText = originalText;
+          copyBtn.classList.remove('copy-success');
+        }, 3000);
+      }
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(promptText).then(triggerSuccess).catch(() => fallbackCopy(promptText));
+      } else {
+        fallbackCopy(promptText);
+      }
+
+      function fallbackCopy(text) {
+        try {
+          const textArea = document.createElement("textarea");
+          textArea.value = text;
+          textArea.style.position = "fixed";
+          textArea.style.left = "-9999px";
+          document.body.appendChild(textArea);
+          textArea.focus();
+          textArea.select();
+          const successful = document.execCommand('copy');
+          document.body.removeChild(textArea);
+          if (successful) triggerSuccess();
+        } catch (err) { console.error('Erro ao copiar:', err); }
+      }
+    }
+  </script>
+</body>
+</html>
