@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- Título oficial que aparecerá no link -->
+  <title>TEZZA PROMPTS OFICIAL</title>
+  
+  <!-- Meta Tags para o link ficar compacto, curto e SEM preview de imagem -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="TEZZA PROMPTS OFICIAL">
+  <meta property="og:title" content="TEZZA PROMPTS OFICIAL">
+  <meta property="og:description" content="Prompts Oficiais da Tezza">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Quicksand:wght@300..700&family=Comfortaa:wght@300..700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-dark: #000000;
+      --card-bg: rgba(20, 20, 20, 0.95);
+      --text-white: #ffffff;
+      --text-gray: #a0a0a0;
+      --border-gray: #333333;
+      --accent-white: #f5f5f5;
+      --glow-color: rgba(255, 255, 255, 0.4);
+      --glow-active: rgba(255, 255, 255, 0.9);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Quicksand', sans-serif;
+      background-color: var(--bg-dark);
+      background-image: 
+        linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+      background-size: 30px 30px;
+      background-attachment: fixed;
+      color: var(--text-white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 20px;
+      position: relative;
+    }
+
+    .container {
+      position: relative;
+      z-index: 10;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 500px;
+      background: var(--card-bg);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 2px solid var(--border-gray);
+      border-radius: 45px;
+      padding: 50px 35px;
+      box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
+      position: relative;
+      text-align: center;
+      transition: all 0.4s ease;
+    }
+
+    .card:hover {
+      border-color: var(--text-gray);
+      box-shadow: 0 0 20px var(--glow-color), 0 25px 50px rgba(0, 0, 0, 0.5);
+    }
+
+    .header {
+      margin-bottom: 30px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .title-wrapper {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+      width: 100%;
+    }
+
+    /* LAÇOS COMO BACKGROUND CSS PARA NÃO APARECEREM NO LINK */
+    .bow-icon {
+      width: 60px;
+      height: 60px;
+      background-image: url('https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExdGJieHI0aXdjcHJsaGptZWp1OXlpeHA2Z2ZtbzdoZ2poOGE5MXgzcSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/nxQA5nWEKzB5uz3Yr8/giphy.gif');
+      background-size: contain;
+      background-repeat: no-repeat;
+      background-position: center;
+      filter: grayscale(100%) brightness(1.5);
+    }
+
+    .bow-icon.right {
+      transform: scaleX(-1);
+    }
+
+    .header h1 {
+      font-family: 'Fredoka', sans-serif;
+      font-size: clamp(2.5rem, 8vw, 3.5rem);
+      color: var(--text-white);
+      font-weight: 600;
+      letter-spacing: -1px;
+      line-height: 1;
+    }
+
+    .subtitle {
+      font-family: 'Fredoka', sans-serif;
+      font-size: 0.9rem;
+      color: var(--text-gray);
+      letter-spacing: 1.5px;
+      font-weight: 500;
+      text-transform: uppercase;
+    }
+
+    .divider {
+      width: 50%;
+      height: 2px;
+      background: var(--border-gray);
+      border-radius: 10px;
+      margin: 25px auto;
+      transition: all 0.4s ease;
+    }
+
+    .card:hover .divider {
+      background: var(--text-gray);
+      box-shadow: 0 0 10px var(--glow-color);
+    }
+
+    .prompt-section {
+      margin-top: 20px;
+    }
+
+    pre {
+      background: rgba(255, 255, 255, 0.05);
+      border: 2px solid var(--border-gray);
+      padding: 25px;
+      border-radius: 30px;
+      font-family: 'Comfortaa', cursive;
+      font-size: 0.95rem;
+      font-weight: 600;
+      line-height: 1.6;
+      color: var(--accent-white);
+      white-space: pre-wrap;
+      word-wrap: break-word;
+      margin-bottom: 30px;
+      text-align: left;
+      transition: all 0.4s ease;
+    }
+
+    pre:hover {
+      border-color: var(--text-gray);
+      box-shadow: 0 0 15px var(--glow-color);
+    }
+
+    button {
+      width: 100%;
+      padding: 18px;
+      background: var(--text-white);
+      color: var(--bg-dark);
+      border: 3px solid transparent;
+      border-radius: 50px;
+      font-family: 'Fredoka', sans-serif;
+      font-size: 1.1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      box-shadow: 0 10px 20px rgba(255, 255, 255, 0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      position: relative;
+    }
+
+    button:hover {
+      transform: translateY(-5px) scale(1.02);
+      background: var(--accent-white);
+      box-shadow: 0 15px 25px rgba(255, 255, 255, 0.2), 0 0 15px var(--glow-color);
+    }
+
+    button:active {
+      transform: scale(0.95);
+    }
+
+    @keyframes button-glow-pulse {
+      0% { border-color: transparent; box-shadow: 0 10px 20px rgba(255, 255, 255, 0.1); }
+      50% { border-color: var(--text-white); box-shadow: 0 0 25px var(--glow-active); }
+      100% { border-color: transparent; box-shadow: 0 10px 20px rgba(255, 255, 255, 0.1); }
+    }
+
+    button.copy-success {
+      animation: button-glow-pulse 0.8s ease-in-out infinite;
+      background: var(--text-white) !important;
+      color: var(--bg-dark) !important;
+    }
+
+    .info-section {
+      margin-top: 35px;
+    }
+
+    .info-mark {
+      font-family: 'Fredoka', sans-serif;
+      color: var(--text-white);
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+      letter-spacing: 1px;
+    }
+
+    .info-footer {
+      font-family: 'Quicksand', sans-serif;
+      color: var(--text-gray);
+      font-size: 0.8rem;
+      font-weight: 500;
+    }
+
+    footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border-gray);
+      font-family: 'Fredoka', sans-serif;
+      font-size: 0.75rem;
+      font-weight: 500;
+      color: var(--text-gray);
+      letter-spacing: 1px;
+    }
+
+    @media (max-width: 640px) {
+      .card { padding: 40px 25px; margin: 0 10px; border-radius: 35px; }
+      .bow-icon { width: 45px; height: 45px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card" id="mainCard">
+      <div class="content">
+        <div class="header">
+          <div class="title-wrapper">
+            <!-- USANDO DIV COM BACKGROUND CSS EM VEZ DE IMG -->
+            <div class="bow-icon left"></div>
+            <h1>Tezza</h1>
+            <div class="bow-icon right"></div>
+          </div>
+          <p class="subtitle">TEZZA PROMPTS OFICIAL</p>
+           <p class="subtitle">FLOW</p>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="prompt-section">
+          <pre id="promptText">
+
+Ultra-realistic cinematic avatar 3D female friends portrait, Blender Cycles render in CGI, inspired by Seedream 5.0 beauty realism and high-end IMVU/The Sims virtual aesthetics. Clearly a fictional digital avatar and not a real photograph. Hyper-detailed virtual influencer design with stylized CGI beauty proportions, luxury editorial aesthetics, advanced cinematic lighting, ultra-polished 3D rendering, and “TEZZA PROMPTS” text at the bottom center in elegant minimalist typography.
+
+CAMERA & COMPOSITION
+
+Vertical 9:16 aspect ratio cinematic wide-angle selfie portrait photographed from a slightly elevated handheld perspective. The framing shows three female avatars standing closely together on a wooden seaside deck above bright turquoise ocean water. The avatar on the left occupies the foreground with one arm extended toward the camera, clearly taking the selfie. The other two avatars stand close behind her, creating a compact and intimate group composition. The open sea, distant horizon, pale blue sky, clouds, and parts of the boat deck remain visible in the background. All three faces and upper bodies remain clearly visible with realistic depth and natural wide-angle perspective.
+
+POSE & BODY POSITIONING
+
+The posing is natural, fluid, playful, and humanized, avoiding artificial stiffness. The avatar on the left stands closest to the camera with her arm extended forward while taking the selfie, leaning slightly toward the group. The avatar in the middle stands behind the foreground avatar with her body turned slightly toward the camera, maintaining a relaxed posture. The avatar on the right stands beside them with one hand holding a red drink and her body angled naturally toward the group. Their shoulders and bodies remain close together, creating an authentic friendship selfie. All physical interactions feel spontaneous, balanced, grounded, and anatomically realistic.
+
+HEAD POSITION & GAZE
+
+female avatar (left) has her head tilted slightly toward the camera, her eyes gently closed, and a broad joyful smile while taking the selfie. female avatar (middle/top) faces slightly toward the camera with a relaxed head angle and a playful expression. Female avatar (right/foreground) turns her head slightly toward the center with softly closed eyes and a subtle confident expression while holding her drink. Exact head angles and orientations remain natural and consistent with the close selfie composition.
+
+FEMALE AVATAR
+
+FACIAL EXPRESSION
+
+Expressions are humanized and expressive. female avatar (left) has a joyful open smile with her eyes gently closed, creating a spontaneous, carefree, and naturally confident summer expression.
+
+FACE & IDENTITY
+
+Adult female avatar with delicate facial structure, smooth warm skin, symmetrical features, dark almond-shaped eyes, softly defined eyebrows, a refined nose, natural full lips, and subtle realistic facial details. The overall appearance is youthful, refined, expressive, and clearly fictional digital-avatar beauty.
+
+HAIR
+
+Black, long, silky hair with a relaxed center part, falling naturally over the shoulders and down the back. Several loose strands move across the face and around the shoulders due to the sea breeze, creating realistic fluid movement, soft volume, and a spontaneous vacation appearance.
+
+ACCESSORIES & DETAILS
+
+Minimalist delicate jewelry and subtle bikini details are visible. One arm is extended toward the camera while holding a modern smartphone just outside or partially at the edge of the frame, clearly taking the selfie without covering any face. The grip and arm position look natural and anatomically realistic.
+
+OUTFIT
+
+Fitted ivory-white bikini with a delicate triangle-style top and matching tie-side bikini bottoms. The fabric has realistic texture, natural folds, subtle highlights, and a refined tropical summer aesthetic.
+
+BODY & PHYSIQUE
+
+Fit and defined feminine physique with a slim waist, toned abdomen, naturally proportioned hips, sculpted legs, and an elegant forward-leaning posture matching the selfie perspective.
+
+SKIN & REALISM
+
+Ultra-detailed Seedream 5.0 skin rendering with realistic pores, subtle glossy highlights, hydrated skin sheen, and physically accurate subsurface scattering. Soft reflective shine appears across the shoulders, stomach, collarbone, and face due to bright natural sunlight. Natural CGI skin texture without excessive smoothing, maintaining polished Blender-style material realism.
+
+FEMALE AVATAR
+
+FACIAL EXPRESSION
+
+Expressions are humanized and expressive. female avatar (middle/top) has a soft, playful pout with a relaxed and confident expression while standing close behind the foreground avatar. The mood is lighthearted, stylish, and naturally confident.
+
+FACE & IDENTITY
+
+Adult female avatar with a sculpted feminine facial structure, smooth light skin, symmetrical features, expressive eyes, softly shaped eyebrows, a refined nose, full glossy lips, and delicate natural facial details. The overall appearance is refined, youthful, glamorous, and clearly fictional CGI.
+
+HAIR
+
+Blonde, long, silky wavy hair with a soft center part, falling naturally over the shoulders and down the back. The hair has realistic fine strands, gentle volume, subtle wind movement, and a luminous blonde finish under the sunlight.
+
+ACCESSORIES & DETAILS
+
+Modern sunglasses rest naturally on top of her head. Minimalist jewelry and delicate accessories are visible without distracting from the face. Her hands remain relaxed near her body while she stands naturally within the close group.
+
+OUTFIT
+
+Fitted black-and-white vertically striped swimsuit with a refined modern silhouette and realistic fabric tension. The material has subtle texture, natural folds, elegant contrast, and a polished beach-club aesthetic.
+
+BODY & PHYSIQUE
+
+Defined and curvaceous feminine physique with a naturally full bust, prominent hips, toned narrow waist, sculpted abdomen, and strong feminine legs, emphasizing a striking and fit appearance.
+
+SKIN & REALISM
+
+Ultra-detailed Seedream 5.0 skin rendering with realistic pores, subtle glossy highlights, hydrated skin sheen, and physically accurate subsurface scattering. Soft reflective shine appears across the shoulders, stomach, collarbone, and face due to direct natural sunlight. Natural CGI skin texture without excessive smoothing, maintaining polished Blender-style material realism.
+
+FEMALE AVATAR
+
+FACIAL EXPRESSION
+
+Expressions are humanized and expressive. female avatar (right/foreground) has softly closed eyes and gently pursed lips, creating a calm, playful, and confident vacation expression while holding her drink.
+
+FACE & IDENTITY
+
+Adult female avatar with a defined oval facial structure, smooth warm skin, symmetrical features, expressive eyes, softly shaped eyebrows, a refined nose, full glossy lips, and delicate realistic facial details. The overall appearance is striking, youthful, confident, and clearly fictional CGI.
+
+HAIR
+
+Very light platinum hair styled in a sleek high ponytail with a clean middle part and smooth straight texture. The ponytail falls naturally behind the shoulder with realistic fine strands, subtle movement from the ocean breeze, and a polished luminous finish.
+
+ACCESSORIES & DETAILS
+
+Minimalist jewelry and refined accessories are visible. She is holding a transparent cup filled with a bright red drink in one hand, with a small straw and realistic liquid reflections. Her other hand rests naturally near her hip while maintaining a balanced standing posture.
+
+OUTFIT
+
+Fitted white bikini partially covered by a lightweight white crochet mesh long-sleeve top and matching open-knit skirt. The fabric has realistic woven texture, natural transparency, soft folds, and a refined tropical beach-club aesthetic.
+
+BODY & PHYSIQUE
+
+Lean and naturally toned feminine physique with defined shoulders, a slim waist, natural feminine curves, toned abdomen, and proportionate legs, matching the confident standing pose in the foreground.
+
+SKIN & REALISM
+
+Ultra-detailed Seedream 5.0 skin rendering with realistic pores, subtle glossy highlights, hydrated skin sheen, and physically accurate subsurface scattering. Soft reflective shine appears across the shoulders, stomach, collarbone, and face due to direct natural sunlight. Natural CGI skin texture without excessive smoothing, maintaining polished Blender-style material realism.
+
+LIGHTING
+
+Bright warm natural sunlight illuminates the faces, hair, shoulders, bodies, drink, and white crochet fabrics. Soft realistic highlights appear across the skin, sunglasses, glass cup, ocean surface, and boat-deck details. Gentle natural shadows create dimensionality while maintaining a vibrant tropical summer atmosphere.
+
+ENVIRONMENT
+
+Wooden seaside boat deck above clear turquoise ocean water with visible ripples and subtle waves. A pale blue horizon extends behind the group beneath a bright sky with soft white clouds. Parts of the boat structure, white seating, railings, and deck accessories remain visible around the edges, while the ocean and sky create a spacious tropical background with natural cinematic depth of field.
+
+MOOD & AESTHETIC
+
+Authentic tropical vacation friendship selfie aesthetic, modern swimwear fashion, beach-club lifestyle, and high-end virtual-avatar beauty rendering. Joyful, youthful, carefree, stylish, intimate, sunlit, and naturally spontaneous.
+
+STYLE & RENDER QUALITY
+
+Ultra-photorealistic Blender Cycles CGI render, cinematic realism, Seedream 5.0 beauty rendering, 8K UHD quality, physically accurate lighting and materials, realistic skin micro-detail, IMVU-inspired beauty repaint style, high-fidelity female friends avatar rendering, realistic depth of field, glossy beauty aesthetic, polished virtual influencer atmosphere, advanced ray tracing, realistic reflections, luxury editorial lighting, ultra-clean cinematic render quality, and clearly fictional CGI avatar aesthetics instead of a real photograph.            
+
+</pre>
+
+          <button onclick="copyPrompt()" id="copyBtn">
+            <span id="btnText">Copiar Prompt</span>
+          </button>
+
+          <div class="info-section">
+            <p class="info-mark">MARQUE @tezza.vu</p>
+            <p class="info-footer">TEZZA PROMPTS OFICIAL — Conteúdo protegido.</p>
+          </div>
+        </div>
+      </div>
+
+      <footer>
+        TEZZA PROMPTS OFICIAL
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    function copyPrompt() {
+      const promptText = document.getElementById('promptText').innerText;
+      const copyBtn = document.getElementById('copyBtn');
+      const btnText = document.getElementById('btnText');
+
+      function triggerSuccess() {
+        const originalText = btnText.innerText;
+        btnText.innerText = 'Prompt copiado com sucesso!';
+        copyBtn.classList.add('copy-success');
+        setTimeout(() => {
+          btnText.innerText = originalText;
+          copyBtn.classList.remove('copy-success');
+        }, 3000);
+      }
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(promptText).then(triggerSuccess).catch(() => fallbackCopy(promptText));
+      } else {
+        fallbackCopy(promptText);
+      }
+
+      function fallbackCopy(text) {
+        try {
+          const textArea = document.createElement("textarea");
+          textArea.value = text;
+          textArea.style.position = "fixed";
+          textArea.style.left = "-9999px";
+          document.body.appendChild(textArea);
+          textArea.focus();
+          textArea.select();
+          const successful = document.execCommand('copy');
+          document.body.removeChild(textArea);
+          if (successful) triggerSuccess();
+        } catch (err) { console.error('Erro ao copiar:', err); }
+      }
+    }
+  </script>
+</body>
+</html>
